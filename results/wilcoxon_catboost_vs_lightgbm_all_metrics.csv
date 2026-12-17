@@ -1,0 +1,8 @@
+metric,CatBoost_mean,LightGBM_mean,mean_diff,wilcoxon_p_raw,better_mean,wilcoxon_p_holm
+accuracy,0.8437,0.843,0.0007,0.9658,CatBoost,0.9658
+precision,0.6909,0.6827,0.0082,0.0393,CatBoost,0.1574
+recall,0.7466,0.7659,-0.0193,0.0044,LightGBM,0.0267
+f1,0.7168,0.7212,-0.0044,0.0851,LightGBM,0.2554
+roc_auc,0.9109,0.9094,0.0015,0.0255,CatBoost,0.1275
+pr_auc,0.7971,0.7916,0.0056,0.0005,CatBoost,0.0034
+brier,0.1048,0.1054,-0.0006,0.1073,CatBoost,0.2554

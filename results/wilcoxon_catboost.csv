@@ -1,0 +1,3 @@
+comparison,mean_f1_diff,wilcoxon_p_raw,effect_size_dz,effect_size_rank_biserial_r,wilcoxon_p_holm
+CatBoost vs K-Nearest Neighbours,0.1822,0.0,4.6877,1.0,0.0
+CatBoost vs LightGBM,-0.0044,0.0851,-0.3905,-0.3969,0.0851
